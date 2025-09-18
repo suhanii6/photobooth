@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photobooth</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Photobooth</h1>
+
+  <div class="photobooth">
+    <div class="photo">
+      <input type="file" id="upload1" accept="image/*">
+      <img id="image1" style="max-width:300px; display:block;">
+      <button onclick="previewCrop(0)">Crop Image 1</button>
+    </div>
+    <div class="photo">
+      <input type="file" id="upload2" accept="image/*">
+      <img id="image2" style="max-width:300px; display:block;">
+      <button onclick="previewCrop(1)">Crop Image 2</button>
+    </div>
+    <div class="photo">
+      <input type="file" id="upload3" accept="image/*">
+      <img id="image3" style="max-width:300px; display:block;">
+      <button onclick="previewCrop(2)">Crop Image 3</button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <label>Brightness</label>
+    <input type="range" id="brightness" min="0" max="200" value="100">
+    <label>Contrast</label>
+    <input type="range" id="contrast" min="0" max="200" value="100">
+    <label>Saturation</label>
+    <input type="range" id="saturation" min="0" max="200" value="100">
+
+   
+
+  </div>
+
+  <button id="generate">Generate Preview</button>
+  <button id="download">Download Photobooth Strip</button>
+
+  <h2>Preview</h2>
+  <canvas id="previewCanvas" style="border: 2px solid black;"></canvas>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
